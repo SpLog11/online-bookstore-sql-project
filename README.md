@@ -99,13 +99,29 @@ The project includes 20 SQL questions divided into two sections.
 
 **Note:** Run the `CREATE DATABASE` statement separately before connecting to the newly created database.
 
-## Repository Files
+## Repository Structure
 
-- `Books.csv` – Books dataset
-- `Customers.csv` – Customers dataset
-- `Orders.csv` – Orders dataset
-- `Online_Bookstore_Project_SQL.sql` – SQL queries and solutions
+```text
+online-bookstore-sql-project/
+│
+├── data/
+│   ├── Books.csv
+│   ├── Customers.csv
+│   └── Orders.csv
+│
+├── sql/
+│   └── Online_Bookstore_Project_SQL.sql
+│
+└── README.md
+```
 
+## Project Files
+
+- `data/Books.csv` – Books dataset
+- `data/Customers.csv` – Customers dataset
+- `data/Orders.csv` – Orders dataset
+- `sql/Online_Bookstore_Project_SQL.sql` – SQL queries and solutions
+- `README.md` – Project documentation
 ## Key Learning Outcomes
 
 - Understanding relational database design.
