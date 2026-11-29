@@ -136,3 +136,28 @@ online-bookstore-sql-project/
 **Project Type:** SQL Data Analysis  
 **Database:** PostgreSQL  
 **Tool:** pgAdmin 4
+
+## Data Verification
+
+Successfully imported and verified all three datasets
+in PostgreSQL.
+
+| Table | Total Records |
+|---|---:|
+| Books | 500 |
+| Customers | 500 |
+| Orders | 500 |
+| Total | 1500 |
+
+## SQL Analysis
+
+The project covers:
+
+- Basic SQL queries
+- Filtering using WHERE
+- Sorting using ORDER BY
+- Aggregate functions
+- INNER JOIN and LEFT JOIN
+- GROUP BY and HAVING
+- Data analysis using multiple tables
+- Revenue and inventory analysis
